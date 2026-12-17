@@ -216,7 +216,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/narcisos-dream.png",
       "heroImage": "files/images/hero/narcisos-dream.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "2 weeks",
       "teamSize": "17 members",
       "engine": "Unity",
@@ -225,13 +225,13 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Top-Down",
         "Arena",
         "Unity"
       ],
       "description": "In this first completely free-themed GameLab, we tried to develop a Top-Down Arena featuring dynamic combat and a dreamlike setting, with the assets changing from a dream version to a nightmare version as the game progresses and the player takes damage. Will you manage not to get trapped in the nightmare?",
-      "longDescription": "Narciso's Dream was the first GameLab project at Event Horizon School — a two-week sprint with no fixed theme, giving our 17-person team full creative freedom. I took on the dual role of Game Designer and Project Manager, defining the core loop of a Top-Down Arena where the visual aesthetic shifts dynamically between a dreamy, peaceful state and a dark nightmare as the player takes damage. Managing a team of this size under tight deadlines taught me how to balance creative ambition with pragmatic scoping.",
+      "longDescription": "Narciso's Dream was the first GameLab project at Event Horizon School — a two-week sprint with no fixed theme, giving our 17-person team full creative freedom. I took on the dual role of Game Designer and Producer, defining the core loop of a Top-Down Arena where the visual aesthetic shifts dynamically between a dreamy, peaceful state and a dark nightmare as the player takes damage. Managing a team of this size under tight deadlines taught me how to balance creative ambition with pragmatic scoping.",
       "links": [
         {
           "label": "Download Build",
@@ -265,7 +265,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/dwarfKeeper.png",
       "heroImage": "files/images/hero/dwarfKeeper.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "6 weeks",
       "teamSize": "16 members",
       "engine": "Unity",
@@ -274,7 +274,7 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Simulation",
         "Management",
         "Unity"
@@ -319,7 +319,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/karen-jaeger.png",
       "heroImage": "files/images/hero/karen-jaeger.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "4 weeks",
       "teamSize": "15 members",
       "engine": "Unity",
@@ -328,13 +328,13 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Beat 'em Up",
         "Destructible",
         "Unity"
       ],
       "description": "Developed for a Game Jam themed \"You're the Villain\", Karen Jaeger is a Beat 'em Up where you play as a stereotypical entitled \"Karen\" — turn a fully destructible setting upside down, put managers and police in their place, and resist until you face the store's supreme manager.",
-      "longDescription": "Karen Jaeger was built for a four-week Game Jam at Event Horizon School around the theme \"You're the Villain\". As Game Designer and Project Manager for a 15-person team, I helped shape a Beat 'em Up where the player takes on the role of a chaos-causing \"Karen\", smashing through a highly destructible retail setting, clashing with managers and police, and fighting all the way up to the supreme manager. It was a fun exercise in embracing an unlikeable protagonist and building satisfying, destructible combat encounters.",
+      "longDescription": "Karen Jaeger was built for a four-week Game Jam at Event Horizon School around the theme \"You're the Villain\". As Game Designer and Producer for a 15-person team, I helped shape a Beat 'em Up where the player takes on the role of a chaos-causing \"Karen\", smashing through a highly destructible retail setting, clashing with managers and police, and fighting all the way up to the supreme manager. It was a fun exercise in embracing an unlikeable protagonist and building satisfying, destructible combat encounters.",
       "links": [
         {
           "label": "Download Build",
@@ -372,7 +372,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/snag-a-bug.png",
       "heroImage": "files/images/hero/snag-a-bug.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "2 weeks",
       "teamSize": "17 members",
       "engine": "Unity",
@@ -381,7 +381,7 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Mobile",
         "Puzzle",
         "Unity"
@@ -417,7 +417,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/hover-2024.png",
       "heroImage": "files/images/hero/hover-2024.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "3 weeks",
       "teamSize": "18 members",
       "engine": "Unity",
@@ -426,7 +426,7 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Remake",
         "Classic",
         "Unity"
@@ -464,7 +464,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/berty-road.png",
       "heroImage": "files/images/hero/berty-road.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "4 weeks",
       "teamSize": "18 members",
       "engine": "Unity",
@@ -473,13 +473,13 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Endless Runner",
         "Remake",
         "Unity"
       ],
       "description": "The second remake project at Event Horizon School — this time of the much more modern Crossy Road. Travel through three historical eras in this time-hopping reinterpretation of the endless runner, unlock every skin, and play as Bert the dinosaur!",
-      "longDescription": "Berty Road is my team's second remake at Event Horizon School, reimagining Crossy Road as a journey through time. Over four weeks with an 18-member team, I worked as Game Designer and Project Manager, shaping an endless-runner structure that carries the player through three distinct historical eras — Prehistory, the Middle Ages, and the Industrial Revolution — each with its own hazards and visual identity, plus a full set of unlockable skins including the dinosaur mascot, Bert.",
+      "longDescription": "Berty Road is my team's second remake at Event Horizon School, reimagining Crossy Road as a journey through time. Over four weeks with an 18-member team, I worked as Game Designer and Producer, shaping an endless-runner structure that carries the player through three distinct historical eras — Prehistory, the Middle Ages, and the Industrial Revolution — each with its own hazards and visual identity, plus a full set of unlockable skins including the dinosaur mascot, Bert.",
       "links": [
         {
           "label": "Download Build",
@@ -508,7 +508,7 @@
       "year": 2024,
       "coverImage": "files/images/cover/descent-remake.png",
       "heroImage": "files/images/hero/descent-remake.png",
-      "role": "Game Designer & Project Manager",
+      "role": "Game Designer & Producer",
       "duration": "4 weeks",
       "teamSize": "15 members",
       "engine": "Unity",
@@ -517,13 +517,13 @@
       ],
       "tags": [
         "Game Design",
-        "Project Management",
+        "Production",
         "Remake",
         "Action",
         "Unity"
       ],
       "description": "The third and final remake at Event Horizon School, reinterpreting the 1995 classic Descent. Travel the corridors of an alien-held space base, retrieve five crates, destroy the station's core, and escape before the meltdown consumes everything.",
-      "longDescription": "Descent Remake is the third and final remake project at Event Horizon School, reimagining the 1995 classic Descent as a first-person action-exploration experience. Across four weeks with a 15-member team, I worked as Game Designer and Project Manager, shaping a mission structure where the player infiltrates an alien-held space station, retrieves five crates scattered through its corridors, and races to destroy the core and escape before a catastrophic meltdown.",
+      "longDescription": "Descent Remake is the third and final remake project at Event Horizon School, reimagining the 1995 classic Descent as a first-person action-exploration experience. Across four weeks with a 15-member team, I worked as Game Designer and Producer, shaping a mission structure where the player infiltrates an alien-held space station, retrieves five crates scattered through its corridors, and races to destroy the core and escape before a catastrophic meltdown.",
       "links": [
         {
           "label": "Download Build",
